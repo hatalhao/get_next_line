@@ -1,0 +1,9 @@
+# Build output
+Get_Next_line
+*.out
+*.o
+
+# Local editor and OS files
+.vscode/
+.DS_Store
+.macos
